@@ -1,0 +1,11 @@
+[project]
+name = "reality-experience"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.augmented]
+path = "contracts/augmented.clar"
+depends_on = []
